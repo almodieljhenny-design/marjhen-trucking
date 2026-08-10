@@ -1,30 +1,319 @@
-<!doctype html>
-<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Marjhen Trucking Services</title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Marjhen Trucking Services — reliable, safe and cost-effective freight transportation in Caloocan City and beyond.">
+<meta name="theme-color" content="#0b1f33">
+<title>Marjhen Trucking Services | Sustainable Freight. Reliable Service.</title>
 <style>
-body{margin:0;font-family:Arial,sans-serif;color:#222;background:#f5f6f8}
-header{background:#17324d;color:#fff;padding:22px 7%;display:flex;justify-content:space-between;align-items:center}
-header h1{margin:0;font-size:24px}nav a{color:#fff;text-decoration:none;margin-left:20px}
-.hero{padding:90px 7%;color:#fff;background:linear-gradient(90deg,rgba(10,30,48,.9),rgba(10,30,48,.5)),url("delivery1.jpg") center/cover}
-.hero h2{font-size:48px;max-width:650px;margin:0 0 15px}.hero p{font-size:19px;max-width:650px;line-height:1.6}
-section{padding:60px 7%}.title{text-align:center;color:#17324d}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.card{background:#fff;padding:25px;border-radius:10px;box-shadow:0 4px 15px #0001}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:25px}.gallery img{width:100%;height:400px;object-fit:cover;border-radius:10px}
-.cta{background:#17324d;color:#fff;text-align:center}footer{background:#0d2235;color:#fff;text-align:center;padding:25px}
-@media(max-width:800px){.cards,.gallery{grid-template-columns:1fr}.hero h2{font-size:38px}nav{display:none}}
-</style></head>
+:root{
+  --navy:#0b1f33;
+  --navy2:#102b43;
+  --blue:#1f648f;
+  --gold:#d9a441;
+  --gold2:#f3c86a;
+  --cream:#f7f5ef;
+  --light:#f3f7fa;
+  --text:#253746;
+  --muted:#6b7c88;
+  --white:#fff;
+  --line:#dfe7ec;
+  --shadow:0 18px 50px rgba(11,31,51,.12);
+}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--text);background:#fff;line-height:1.65}
+a{text-decoration:none}
+.container{width:min(1160px,90%);margin:auto}
+.topbar{background:#071727;color:#dbe6ed;font-size:13px}
+.topbar .container{display:flex;justify-content:space-between;gap:20px;padding:8px 0}
+header{position:sticky;top:0;z-index:100;background:rgba(11,31,51,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;color:#fff}
+.logo-mark{width:45px;height:45px;border:2px solid var(--gold);border-radius:12px;display:grid;place-items:center;font-weight:900;color:var(--gold);letter-spacing:-1px}
+.brand strong{display:block;font-size:19px;letter-spacing:.6px}
+.brand small{display:block;color:#b9c8d3;font-size:10px;letter-spacing:2px;text-transform:uppercase}
+nav{display:flex;align-items:center;gap:27px}
+nav a{color:#e8eff4;font-size:14px;font-weight:700}
+nav a:hover{color:var(--gold2)}
+.nav-cta{background:var(--gold);color:var(--navy)!important;padding:11px 16px;border-radius:8px}
+.hero{position:relative;min-height:720px;display:flex;align-items:center;overflow:hidden;background:
+linear-gradient(90deg,rgba(6,20,33,.95) 0%,rgba(6,20,33,.78) 43%,rgba(6,20,33,.25) 100%),
+url("delivery1.jpg") center/cover}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:100px;background:linear-gradient(transparent,#fff);opacity:.08}
+.hero-content{position:relative;z-index:2;max-width:720px;color:#fff;padding:90px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--gold2);font-weight:800;font-size:12px;letter-spacing:2px;text-transform:uppercase;margin-bottom:18px}
+.eyebrow:before{content:"";width:34px;height:2px;background:var(--gold)}
+h1{font-size:clamp(44px,6vw,76px);line-height:1.02;letter-spacing:-2px;margin:0 0 22px}
+h1 span{color:var(--gold2)}
+.hero p{font-size:19px;max-width:650px;color:#e6eef3;margin:0}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 21px;border-radius:8px;font-weight:800;transition:.2s}
+.btn-primary{background:var(--gold);color:var(--navy);box-shadow:0 8px 24px rgba(217,164,65,.22)}
+.btn-primary:hover{transform:translateY(-2px);background:var(--gold2)}
+.btn-outline{border:1px solid rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.05)}
+.btn-outline:hover{background:#fff;color:var(--navy)}
+.hero-stats{display:flex;gap:34px;margin-top:42px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18)}
+.hero-stats strong{display:block;font-size:22px;color:#fff}
+.hero-stats span{font-size:11px;color:#b9c8d3;text-transform:uppercase;letter-spacing:1px}
+section{padding:90px 0}
+.section-head{text-align:center;max-width:760px;margin:0 auto 48px}
+.kicker{color:var(--blue);font-weight:900;font-size:11px;letter-spacing:2.5px;text-transform:uppercase}
+.section-head h2{font-size:clamp(31px,4vw,45px);line-height:1.12;color:var(--navy);margin:8px 0 13px;letter-spacing:-.8px}
+.section-head p{color:var(--muted);margin:0}
+.about{background:#fff}
+.about-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:62px;align-items:center}
+.photo-card{position:relative}
+.photo-card img{width:100%;height:510px;object-fit:cover;border-radius:18px;display:block;box-shadow:var(--shadow)}
+.photo-badge{position:absolute;left:22px;bottom:22px;background:#fff;padding:16px 19px;border-radius:12px;box-shadow:0 12px 30px #0002}
+.photo-badge strong{display:block;color:var(--navy);font-size:18px}
+.photo-badge span{font-size:12px;color:var(--muted)}
+.about-copy h3{font-size:28px;color:var(--navy);margin:0 0 15px}
+.about-copy p{color:var(--muted)}
+.checks{list-style:none;padding:0;margin:24px 0}
+.checks li{display:flex;gap:12px;margin:14px 0;font-weight:700;color:var(--text)}
+.checks li:before{content:"✓";display:grid;place-items:center;flex:none;width:22px;height:22px;border-radius:50%;background:#eaf3f8;color:var(--blue);font-size:12px}
+.services{background:var(--light)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 23px;box-shadow:0 8px 30px rgba(11,31,51,.05);transition:.2s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card-icon{width:48px;height:48px;border-radius:12px;background:#edf5f9;color:var(--blue);display:grid;place-items:center;font-size:24px}
+.card h3{color:var(--navy);margin:18px 0 8px;font-size:19px}
+.card p{color:var(--muted);font-size:14px;margin:0}
+.process{background:var(--cream)}
+.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.process-card{background:#fff;border-radius:16px;padding:30px;border:1px solid #e9e3d5}
+.number{font-size:12px;color:var(--gold);font-weight:900;letter-spacing:2px}
+.process-card h3{color:var(--navy);margin:9px 0}
+.process-card p{color:var(--muted);font-size:14px}
+.gallery-grid{display:grid;grid-template-columns:1.35fr .65fr;grid-template-rows:250px 250px;gap:16px}
+.gallery-item{position:relative;overflow:hidden;border-radius:16px;background:#ddd}
+.gallery-item:first-child{grid-row:1/3}
+.gallery-item img{width:100%;height:100%;object-fit:cover;display:block;transition:.4s}
+.gallery-item:hover img{transform:scale(1.04)}
+.gallery-caption{position:absolute;left:0;right:0;bottom:0;padding:34px 20px 17px;color:#fff;font-weight:800;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.why{background:var(--navy);color:#fff}
+.why .section-head h2{color:#fff}
+.why .section-head p{color:#b9c8d3}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.value{border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:30px;background:rgba(255,255,255,.035)}
+.value h3{margin:0 0 8px;color:var(--gold2)}
+.value p{margin:0;color:#b9c8d3;font-size:14px}
+.contact{background:var(--light)}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px}
+.contact-panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:34px;box-shadow:0 8px 30px rgba(11,31,51,.05)}
+.contact-panel h3{margin:0 0 20px;color:var(--navy);font-size:25px}
+.contact-list{display:grid;gap:17px}
+.contact-row{display:flex;gap:14px;align-items:flex-start}
+.contact-icon{width:40px;height:40px;border-radius:10px;background:#edf5f9;display:grid;place-items:center;flex:none}
+.contact-row strong{display:block;color:var(--navy);font-size:13px}
+.contact-row a,.contact-row span{color:var(--muted);font-size:14px}
+.map-card{background:linear-gradient(135deg,#0b1f33,#1f648f);border-radius:18px;color:#fff;padding:34px;display:flex;flex-direction:column;justify-content:space-between;min-height:300px}
+.map-card h3{font-size:27px;margin:0 0 12px}
+.map-card p{color:#d8e5ec}
+.map-card .btn{align-self:flex-start;background:#fff;color:var(--navy)}
+footer{background:#071727;color:#aebdca;padding:32px 0}
+.footer-grid{display:flex;justify-content:space-between;gap:25px;align-items:center}
+.footer-brand{color:#fff;font-weight:800}
+.footer-links{display:flex;gap:20px;font-size:13px}
+.footer-links a{color:#aebdca}
+.floating{position:fixed;right:20px;bottom:20px;z-index:120;display:flex;flex-direction:column;gap:10px}
+.float-btn{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:900;box-shadow:0 10px 25px #0003;font-size:22px}
+.whatsapp{background:#25d366}
+.messenger{background:#168aff}
+@media(max-width:950px){
+ nav{gap:14px}.cards{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr}.photo-card img{height:420px}
+ .contact-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:680px){
+ .topbar .container{display:none}.nav{height:68px}.brand strong{font-size:16px}.brand small{font-size:8px}
+ nav{display:none}.hero{min-height:650px}.hero-content{padding:80px 0}h1{letter-spacing:-1.2px}
+ .hero-stats{gap:18px}.hero-stats strong{font-size:18px}.hero-stats span{font-size:9px}
+ section{padding:68px 0}.cards,.process-grid,.values,.gallery-grid{grid-template-columns:1fr}
+ .gallery-grid{grid-template-rows:310px 220px 220px}.gallery-item:first-child{grid-row:auto}
+ .photo-card img{height:340px}.footer-grid{flex-direction:column;text-align:center}
+ .floating{right:14px;bottom:14px}.float-btn{width:48px;height:48px}
+}
+</style>
+</head>
 <body>
-<header><h1>Marjhen Trucking Services</h1><nav><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav></header>
-<section class="hero"><h2>Reliable Freight. Safe Delivery.</h2><p>Dependable, safe and cost-effective freight transportation solutions for businesses that keep moving.</p></section>
-<section id="about"><h2 class="title">About Us</h2><p>Founded in 2025, Marjhen Trucking Services is a full-service trucking company focused on reliable, safe and cost-effective freight transportation. We value safety, punctuality, reliability and customer satisfaction.</p></section>
-<section id="services"><h2 class="title">Our Services</h2><div class="cards">
-<div class="card"><h3>Long-Haul Trucking</h3><p>Reliable transportation for shipments traveling longer distances.</p></div>
-<div class="card"><h3>Local Deliveries</h3><p>Efficient and dependable delivery support for local routes.</p></div>
-<div class="card"><h3>Dry Van Freight</h3><p>Secure transportation for boxed and general dry goods.</p></div>
-<div class="card"><h3>Dedicated Contract Services</h3><p>Consistent trucking support for ongoing business requirements.</p></div>
-</div></section>
-<section id="gallery"><h2 class="title">Our Delivery Operations</h2><p style="text-align:center">Loading and delivery activities by the Marjhen Trucking team.</p>
-<div class="gallery"><img src="delivery1.jpg" alt="Marjhen Trucking loading operation"><img src="delivery2.jpg" alt="Marjhen Trucking delivery truck and boxes"></div></section>
-<section class="cta" id="contact"><h2>Ready to Move Your Freight?</h2><p>Contact Marjhen Trucking Services for dependable transportation support.</p></section>
-<footer>© 2026 Marjhen Trucking Services. All rights reserved.</footer>
-</body></html>
+
+<div class="topbar">
+  <div class="container">
+    <span>Camiguin St. Brgy 179 Horacio Dela Costa 2, Caloocan City</span>
+    <span>0927-811-3155 &nbsp;•&nbsp; 0915-387-9949</span>
+  </div>
+</div>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="Marjhen Trucking Services home">
+      <div class="logo-mark">MT</div>
+      <div><strong>MARJHEN TRUCKING</strong><small>Sustainable Freight • Reliable Service</small></div>
+    </a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#process">How We Work</a>
+      <a href="#gallery">Gallery</a>
+      <a class="nav-cta" href="#contact">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">Trusted Transportation Partner</div>
+      <h1>Move Freight With <span>Confidence.</span></h1>
+      <p>Reliable, safe and cost-effective trucking solutions for businesses that need dependable delivery support.</p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="tel:09278113155">☎ Call Us Now</a>
+        <a class="btn btn-outline" href="#services">Explore Services</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>2025</strong><span>Founded</span></div>
+        <div><strong>Safety</strong><span>First Priority</span></div>
+        <div><strong>Reliable</strong><span>Service Focus</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">Who We Are</div>
+      <h2>A Trucking Partner You Can Count On</h2>
+      <p>Built around dependable service, careful handling and practical transportation solutions.</p>
+    </div>
+    <div class="about-grid">
+      <div class="photo-card">
+        <img src="delivery2.jpg" alt="Marjhen Trucking delivery vehicle and cargo">
+        <div class="photo-badge"><strong>Safe. Reliable. On Time.</strong><span>Focused on keeping your supply chain moving.</span></div>
+      </div>
+      <div class="about-copy">
+        <h3>About Marjhen Trucking Services</h3>
+        <p>Founded in 2025, Marjhen Trucking Services is a full-service trucking company specializing in reliable, safe and cost-effective freight transportation.</p>
+        <p>Our experience in delivery operations and handling business tools and supplies gives us a practical understanding of the importance of proper loading, coordination and timely delivery.</p>
+        <ul class="checks">
+          <li>Safety-first transportation practices</li>
+          <li>Reliable and punctual delivery support</li>
+          <li>Customer-centered service</li>
+          <li>Flexible transportation solutions</li>
+        </ul>
+        <a class="btn btn-primary" href="#contact">Talk to Our Team</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">What We Do</div>
+      <h2>Transportation Services</h2>
+      <p>Solutions designed around your route, cargo and delivery requirements.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="card-icon">🚚</div><h3>Long-Haul Trucking</h3><p>Dependable transportation for shipments traveling longer distances.</p></div>
+      <div class="card"><div class="card-icon">📦</div><h3>Local Deliveries</h3><p>Efficient delivery support for local routes and scheduled drop-offs.</p></div>
+      <div class="card"><div class="card-icon">🛡️</div><h3>Dry Van Freight</h3><p>Secure transportation for boxed and general dry goods.</p></div>
+      <div class="card"><div class="card-icon">🤝</div><h3>Dedicated Contract</h3><p>Consistent trucking support for recurring business requirements.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="process">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">Simple & Professional</div>
+      <h2>How We Work</h2>
+      <p>A straightforward process from inquiry to delivery.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-card"><div class="number">01 — INQUIRE</div><h3>Tell Us What You Need</h3><p>Share your pickup location, destination, cargo details and preferred schedule.</p></div>
+      <div class="process-card"><div class="number">02 — COORDINATE</div><h3>Plan the Delivery</h3><p>We coordinate the transportation requirements and prepare the delivery plan.</p></div>
+      <div class="process-card"><div class="number">03 — DELIVER</div><h3>Move With Confidence</h3><p>Your cargo is handled with care and transported with safety and reliability in mind.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">Our Work</div>
+      <h2>Delivery Operations</h2>
+      <p>Real photos from loading and delivery activities.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure class="gallery-item"><img src="delivery1.jpg" alt="Marjhen Trucking team loading cargo"><figcaption class="gallery-caption">Loading & handling operations</figcaption></figure>
+      <figure class="gallery-item"><img src="delivery2.jpg" alt="Marjhen Trucking delivery vehicle"><figcaption class="gallery-caption">Cargo ready for delivery</figcaption></figure>
+      <figure class="gallery-item"><img src="delivery1.jpg" alt="Marjhen Trucking freight loading"><figcaption class="gallery-caption">Reliable delivery support</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker" style="color:var(--gold2)">Why Marjhen</div>
+      <h2>Built on the Values That Matter</h2>
+      <p>Every delivery is supported by a simple commitment to safety, reliability and customer service.</p>
+    </div>
+    <div class="values">
+      <div class="value"><h3>Safety First</h3><p>We prioritize careful loading, handling and transportation practices.</p></div>
+      <div class="value"><h3>Reliability</h3><p>We work to keep deliveries organized, coordinated and on schedule.</p></div>
+      <div class="value"><h3>Customer-Centered</h3><p>We aim to provide responsive, practical and dependable service.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">Get In Touch</div>
+      <h2>Let's Move Your Freight</h2>
+      <p>Have a delivery requirement? Contact Marjhen Trucking Services today.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-panel">
+        <h3>Contact Information</h3>
+        <div class="contact-list">
+          <div class="contact-row"><div class="contact-icon">☎</div><div><strong>Phone</strong><a href="tel:09278113155">0927-811-3155</a><br><a href="tel:09153879949">0915-387-9949</a></div></div>
+          <div class="contact-row"><div class="contact-icon">✉</div><div><strong>Email</strong><a href="mailto:almodieljhenny@gmail.com">almodieljhenny@gmail.com</a></div></div>
+          <div class="contact-row"><div class="contact-icon">📘</div><div><strong>Facebook</strong><a href="https://www.facebook.com/share/1SFHr4yjSW/" target="_blank" rel="noopener">Visit our Facebook Page</a></div></div>
+          <div class="contact-row"><div class="contact-icon">📍</div><div><strong>Business Address</strong><span>Camiguin St. Brgy 179 Horacio Dela Costa 2, Caloocan City</span></div></div>
+        </div>
+      </div>
+      <div class="map-card">
+        <div>
+          <div class="kicker" style="color:var(--gold2)">Transportation Support</div>
+          <h3>Ready when your business needs to move.</h3>
+          <p>Send us your delivery requirements and our team can coordinate the next steps.</p>
+        </div>
+        <div class="buttons">
+          <a class="btn" href="mailto:almodieljhenny@gmail.com?subject=Marjhen%20Trucking%20Inquiry">Email an Inquiry</a>
+          <a class="btn" style="background:var(--gold);color:var(--navy)" href="tel:09278113155">Call 0927-811-3155</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div><div class="footer-brand">MARJHEN TRUCKING SERVICES</div><div>© 2026. Sustainable Freight. Reliable Service.</div></div>
+    <div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
+  </div>
+</footer>
+
+<div class="floating" aria-label="Quick contact">
+  <a class="float-btn whatsapp" href="https://wa.me/639278113155?text=Hello%20Marjhen%20Trucking%20Services%2C%20I%20would%20like%20to%20inquire%20about%20your%20trucking%20services." target="_blank" rel="noopener" title="WhatsApp inquiry">◉</a>
+  <a class="float-btn messenger" href="https://www.facebook.com/share/1SFHr4yjSW/" target="_blank" rel="noopener" title="Facebook / Messenger inquiry">f</a>
+</div>
+
+</body>
+</html>

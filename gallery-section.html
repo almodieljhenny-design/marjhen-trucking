@@ -1,0 +1,113 @@
+<!-- MARJHEN TRUCKING PHOTO GALLERY
+Paste this section inside index.html where you want the gallery to appear.
+The six JPG files should be in the same folder as index.html.
+-->
+<section id="gallery" class="gallery-section">
+  <div class="gallery-heading">
+    <span class="eyebrow">OUR WORK</span>
+    <h2>Photo Gallery</h2>
+    <p>Real delivery, loading, transport, and day-to-day operations of Marjhen Trucking Services.</p>
+  </div>
+
+  <div class="gallery-grid">
+    <a class="gallery-card" href="gallery-01-cargo-transport.jpg" target="_blank">
+      <img src="gallery-01-cargo-transport.jpg" alt="Cargo safely loaded for transport">
+      <div class="gallery-caption">Cargo Transport</div>
+    </a>
+
+    <a class="gallery-card" href="gallery-02-business-registration.jpg" target="_blank">
+      <img src="gallery-02-business-registration.jpg" alt="Marjhen Trucking business documentation">
+      <div class="gallery-caption">Business Documentation</div>
+    </a>
+
+    <a class="gallery-card" href="gallery-03-team-work.jpg" target="_blank">
+      <img src="gallery-03-team-work.jpg" alt="Delivery team at work">
+      <div class="gallery-caption">Team at Work</div>
+    </a>
+
+    <a class="gallery-card" href="gallery-04-delivery-vehicle.jpg" target="_blank">
+      <img src="gallery-04-delivery-vehicle.jpg" alt="Marjhen Trucking delivery vehicle">
+      <div class="gallery-caption">Delivery Vehicle</div>
+    </a>
+
+    <a class="gallery-card" href="gallery-05-loading-delivery.jpg" target="_blank">
+      <img src="gallery-05-loading-delivery.jpg" alt="Loading goods for delivery">
+      <div class="gallery-caption">Loading & Delivery</div>
+    </a>
+
+    <a class="gallery-card" href="gallery-06-box-delivery.jpg" target="_blank">
+      <img src="gallery-06-box-delivery.jpg" alt="Boxes prepared for delivery">
+      <div class="gallery-caption">Goods Handling</div>
+    </a>
+  </div>
+</section>
+
+<style>
+.gallery-section {
+  padding: 80px 6%;
+  background: #f7f8fa;
+}
+.gallery-heading {
+  max-width: 760px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+.gallery-heading .eyebrow {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  opacity: .65;
+}
+.gallery-heading h2 {
+  margin: 10px 0 12px;
+  font-size: clamp(32px, 5vw, 48px);
+}
+.gallery-heading p {
+  margin: 0;
+  color: #667085;
+  line-height: 1.7;
+}
+.gallery-grid {
+  max-width: 1180px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.gallery-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  min-height: 280px;
+  border-radius: 18px;
+  background: #111;
+  box-shadow: 0 12px 35px rgba(0,0,0,.10);
+  text-decoration: none;
+}
+.gallery-card img {
+  width: 100%;
+  height: 320px;
+  display: block;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+.gallery-card:hover img {
+  transform: scale(1.05);
+}
+.gallery-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 22px 18px 16px;
+  color: white;
+  font-weight: 700;
+  background: linear-gradient(transparent, rgba(0,0,0,.78));
+}
+@media (max-width: 850px) {
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .gallery-grid { grid-template-columns: 1fr; }
+}
+</style>
